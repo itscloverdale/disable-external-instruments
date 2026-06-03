@@ -1,0 +1,7 @@
+{
+  "name": "External Instruments",
+  "author": "Alex Walsh",
+  "entry": "dist/extension.js",
+  "version": "1.0.0",
+  "minimumApiVersion": "1.0.0"
+}
