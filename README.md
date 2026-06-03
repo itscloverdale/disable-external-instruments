@@ -25,7 +25,7 @@ Both actions are a single undo step.
 **Prerequisites:** Node.js ≥ 24.14.1
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/disable-external-instruments.git
+git clone https://github.com/itscloverdale/disable-external-instruments.git
 cd disable-external-instruments
 npm install
 npm run build      # compile
