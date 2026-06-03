@@ -1,6 +1,6 @@
 # Disable External Instruments
 
-An [Ableton Live Extensions SDK](https://www.ableton.com) extension that lets you disable or enable every **Ext. Instrument** device across all tracks in one click — useful for reducing CPU load or silencing external hardware without touching each track individually.
+An [Ableton Live Extensions SDK](https://www.ableton.com) extension that lets you disable or enable every **Ext. Instrument** device across all tracks in one click — useful to quickly disable external instruments before exporting to avoid exporting in real time.
 
 ## Usage
 
@@ -14,8 +14,8 @@ Both actions are a single undo step.
 ## Installation
 
 1. Download `External-Instruments-1.0.0.ablx` from the [Releases](../../releases) page
-2. Double-click the `.ablx` file — Live will prompt you to install it
-3. Make sure **Developer Mode is OFF** in `Preferences → Extensions`
+2. `Settings → Extensions`, choose the `.ablx` file
+3. Make sure **Developer Mode is OFF** in `Settings → Extensions`
 4. Restart Live — the context menu items will appear automatically
 
 > Requires Ableton Live 12 Beta (or later) with Extensions support.
